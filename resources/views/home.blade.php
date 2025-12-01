@@ -13,7 +13,12 @@
         <input name ="email" type="text" placeholder="email">
         <input name ="password" type="password" placeholder="password">
         <button>Register</button>
+    <div style="border :3px solid black;">
     <h2> Login</h2>
+    <form action="/Login" method="post">
+        <input name="Loginname" type="text" placeholder="name">
+        <input name="Loginemail" type="text" placeholder="email">
+        <button>Login</button>
 </form>
 </div>
 </body>
