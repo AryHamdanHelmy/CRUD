@@ -7,3 +7,5 @@ Route::get('/', function () {
     return view('home');
 });
 Route::post ('/register', [userController::class,'register']);
+Route::post ('/logout', [userController::class,'logout']);
+Route::post ('/login', [userController::class,'login']);
